@@ -8,16 +8,6 @@
 
 [http://www.wordreference.com/conj/EsVerbs.aspx?v=temer Ejemplo -ER]
 
-# NOTAS
-
-* Acelerar la compilación i6 quitando la generación del xml-debug file:
-
-
-<code>
-Include (-!% -~k
--) before "ICL Commands" in "Output.i6t".
-</code>
-
 
 
 #Extensiones Compatibles
