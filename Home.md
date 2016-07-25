@@ -7,6 +7,8 @@
 
 La traducción al español del lenguaje de juego se basa en el trabajo de traducción de Inform 6 por parte de [Zak](http://wiki.caad.es/Zak) ([InformATE](http://wiki.caad.es/InformATE)). Colaboraron autores del ámbito de la ficción interactiva hispana, reunidos en torno a la comunidad del [CAAD](http://www.caad.es/).
 
+
+# Tutoriales
 A continuación tienes enlaces a tutoriales y guías para aprender a crear aventuras:
 
 **[Tutorial de Inform 7](http://caad.es/informate/infsp/downloads/XaviTutorial-I7.rar)**, un completo tutorial desde cero para empezar a programar tus propios relatos interactivos. Creado por [Xavi C](http://wiki.caad.es/Grendel_Khan).
