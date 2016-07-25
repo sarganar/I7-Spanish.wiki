@@ -11,9 +11,9 @@
 
 
 #Extensiones Compatibles
-[http://www.emshort.com/pl/ Public Library]
+[Public Library](http://www.emshort.com/pl/)
 
-[http://www.emshort.com/pl/payloads/ Directorio Manual]
+[Directorio Manual](http://www.emshort.com/pl/payloads/)
 
 
 # regarding list writer internals
