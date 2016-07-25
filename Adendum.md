@@ -1,12 +1,12 @@
 # LINKS
 
-[http://emshort.wordpress.com/2014/05/07/inform-6l02/ Notas de emshort ]
+[Notas de emshort](http://emshort.wordpress.com/2014/05/07/inform-6l02/)
 
-[http://emshort.wordpress.com/2014/05/08/working-notes-on-updating-extensions-for-inform-6l02/ Notas 2 de emshort]
+[Notas 2 de emshort](http://emshort.wordpress.com/2014/05/08/working-notes-on-updating-extensions-for-inform-6l02/)
 
-[http://lema.rae.es/dpd/apendices/apendice1.html#verirreg RAE:Modelos de conjugación verbal]
+[RAE:Modelos de conjugación verbal](http://lema.rae.es/dpd/apendices/apendice1.html#verirreg)
 
-[http://www.wordreference.com/conj/EsVerbs.aspx?v=temer Ejemplo -ER]
+[Ejemplo -ER](http://www.wordreference.com/conj/EsVerbs.aspx?v=temer)
 
 
 
