@@ -11,4 +11,4 @@ La traducción al español del lenguaje de juego se basa en el trabajo de traduc
 # Tutoriales
 A continuación tienes enlaces a tutoriales y guías para aprender a crear aventuras:
 
-**[Tutorial de Inform 7](http://caad.es/informate/infsp/downloads/XaviTutorial-I7.rar)**, un completo tutorial desde cero para empezar a programar tus propios relatos interactivos. Creado por [Xavi C](http://wiki.caad.es/Grendel_Khan).    _Actualmente Capítulos 1-6 (de 8)_
+**[Tutorial de Inform 7](http://caad.es/informate/infsp/downloads/XaviTutorial-I7.rar)**, un completo tutorial desde cero para empezar a programar tus propios relatos interactivos. Creado por [Xavi C](http://wiki.caad.es/Grendel_Khan).    _Actualmente Capítulos 1-7 (de 8)_
